@@ -10,21 +10,21 @@ bandit==1.9.4
     # via -r requirements-dev.in
 boolean-py==5.0
     # via license-expression
-cachecontrol[filecache]==0.14.4
+cachecontrol[filecache]==0.15.0
     # via
     #   cachecontrol
     #   pip-audit
-certifi==2026.10.23
+certifi==2026.11.20
     # via requests
-charset-normalizer==3.5.2
+charset-normalizer==3.5.3
     # via requests
-cyclonedx-python-lib==11.12.0
+cyclonedx-python-lib==11.13.0
     # via pip-audit
 defusedxml==0.7.1
     # via py-serializable
 dill==0.4.1
     # via pylint
-filelock==4.2.9
+filelock==4.3.1
     # via cachecontrol
 idna==3.20
     # via requests
@@ -32,7 +32,7 @@ isort==9.0.2
     # via pylint
 license-expression==30.4.4
     # via cyclonedx-python-lib
-markdown-it-py==4.2.0
+markdown-it-py==4.3.0
     # via rich
 mccabe==0.7.0
     # via pylint
@@ -44,7 +44,7 @@ mypy-extensions==1.2.0
     # via isort
 packageurl-python==0.17.6
     # via cyclonedx-python-lib
-packaging==26.3
+packaging==26.4
     # via
     #   pip-audit
     #   pip-requirements-parser
@@ -54,19 +54,19 @@ pip-audit==2.10.1
     # via -r requirements-dev.in
 pip-requirements-parser==32.0.1
     # via pip-audit
-platformdirs==4.14.5
+platformdirs==4.14.8
     # via
     #   pip-audit
     #   pylint
-py-serializable==2.1.0
+py-serializable==2.2.0
     # via cyclonedx-python-lib
 pygments==2.21.0
     # via rich
-pylint==4.1.3
+pylint==4.1.4
     # via -r requirements-dev.in
 pyparsing==3.3.3
     # via pip-requirements-parser
-pyyaml==6.0.3
+pyyaml==6.0.4
     # via bandit
 requests==2.34.2
     # via
@@ -78,13 +78,13 @@ rich==15.0.0
     #   pip-audit
 sortedcontainers==2.4.0
     # via cyclonedx-python-lib
-stevedore==5.9.1
+stevedore==5.10.0
     # via bandit
 tomli==2.5.0
     # via pip-audit
 tomli-w==1.2.0
     # via pip-audit
-tomlkit==0.15.2
+tomlkit==0.15.3
     # via pylint
 typing-extensions==4.16.0
     # via
