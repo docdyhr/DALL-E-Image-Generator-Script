@@ -3,6 +3,9 @@
 # Please see the documentation for all configuration options:
 # https://docs.github.com/code-security/dependabot/dependabot-version-updates/configuration-options-for-the-dependabot.yml-file
 
+# T3 low-touch repo (docdyhr maintenance plan v2, 2026-12-04): security updates only.
+# open-pull-requests-limit: 0 turns version updates off per ecosystem; Dependabot
+# security updates (repo setting) keep opening PRs. Restore a limit to resume them.
 version: 2
 updates:
   # Enable version updates for Python dependencies
@@ -14,7 +17,7 @@ updates:
       time: "09:00"
       timezone: "Europe/Copenhagen"
     # Update dependencies weekly
-    open-pull-requests-limit: 10
+    open-pull-requests-limit: 0  # security updates only (T3)
     # Labels to apply to Dependabot PRs
     labels:
       - "dependencies"
@@ -43,6 +46,7 @@ updates:
   # Enable security updates for GitHub Actions (if you add any workflows)
   - package-ecosystem: "github-actions"
     directory: "/"
+    open-pull-requests-limit: 0  # security updates only (T3)
     schedule:
       interval: "weekly"
       day: "monday"
